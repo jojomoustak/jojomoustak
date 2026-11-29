@@ -1,14 +1,14 @@
 
 # Hi, I'm Jojo.
 
-`Software Development Student` · `Greece`
+**Software Development Student · Greece**
 
-I'm a software development student interested in building
-applications and understanding how technology works.
+I'm a software development student passionate about
+technology, application development and software design.
 
-Beyond my studies, I develop personal projects, experiment
-with different technologies and explore new areas of
-software engineering.
+Alongside my studies, I work on independent projects,
+experiment with different technologies and explore
+new approaches to building useful applications.
 
 ## Featured Project
 
@@ -16,9 +16,9 @@ software engineering.
 
 **Medication management, simplified.**
 
-An independent software project focused on medication
-identification, organization and accessibility through
-a modern digital experience.
+An independent project focused on medication identification,
+organization and accessibility through a modern digital
+experience.
 
 ## Languages & Technologies
 
@@ -39,11 +39,19 @@ SQL · PL/SQL · Oracle Database · JavaFX
 | Project | Description |
 | :--- | :--- |
 | [Pomodoro](https://github.com/jojomoustak/Pomodoro) | Customizable productivity timer |
-| [eShop](https://github.com/jojomoustak/eShop) | E-commerce website |
-| [BarberShop](https://github.com/jojomoustak/BarberShop) | Small business website |
-| [TicTacToe](https://github.com/jojomoustak/TicTacToe) | Interactive game |
+| [eShop](https://github.com/jojomoustak/eShop) | E-commerce web application |
+| [BarberShop](https://github.com/jojomoustak/BarberShop) | Business website |
+| [TicTacToe](https://github.com/jojomoustak/TicTacToe) | Interactive classic game |
 
-## GitHub Statistics
+## Areas of Interest
+
+- Web & Mobile Application Development
+- Software Engineering
+- Full-Stack Development
+- UI/UX & Product Design
+- Artificial Intelligence & Automation
+
+## GitHub Activity
 
 <div align="center">
 
@@ -55,14 +63,6 @@ SQL · PL/SQL · Oracle Database · JavaFX
 
 </div>
 
-## Currently Learning
-
-- Object-oriented programming
-- Backend development & REST APIs
-- Database design
-- Computer networks
-- Operating systems
-
 ---
 
 <div align="center">
@@ -72,4 +72,5 @@ SQL · PL/SQL · Oracle Database · JavaFX
 </a>
 
 </div>
+
 
