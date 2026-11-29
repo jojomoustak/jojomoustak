@@ -3,18 +3,16 @@
 
 **Software Development Student · Greece**
 
-I'm a software development student interested in
-building applications and understanding the technology
-behind them.
+I'm a software development student interested in building
+applications and understanding how software works.
 
-Alongside my studies, I work on personal projects,
-explore different programming languages and experiment
-with software development and design.
+This profile documents my learning journey through programming
+exercises, personal projects and practical implementations.
 
 ## Languages & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,cpp,js,ts,html,css,react" />
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,js,ts,php,html,css,react" />
 </p>
 
 SQL · PL/SQL · Oracle Database · JavaFX
@@ -22,13 +20,13 @@ SQL · PL/SQL · Oracle Database · JavaFX
 ## Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,nodejs,npm,linux,windows" />
+  <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,docker,nodejs,npm,linux,windows" />
 </p>
-
 
 ## Programming Repositories
 
-Exercises, implementations and personal projects.
+A collection of exercises and projects documenting my
+progress in software development.
 
 | Repository | Focus |
 | :--- | :--- |
@@ -39,24 +37,15 @@ Exercises, implementations and personal projects.
 | [JavaScript](https://github.com/jojomoustak/JavaScript) | Web development & APIs |
 | [TypeScript](https://github.com/jojomoustak/TypeScript) | Type-safe development |
 | [HTML & CSS](https://github.com/jojomoustak/HTML-CSS) | Web design & responsive layouts |
-
-
-## Selected Projects
-
-| Project | Description |
-| :--- | :--- |
-| [Pomodoro](https://github.com/jojomoustak/Pomodoro) | Customizable productivity timer |
-| [eShop](https://github.com/jojomoustak/eShop) | E-commerce website |
-| [BarberShop](https://github.com/jojomoustak/BarberShop) | Business website |
-| [TicTacToe](https://github.com/jojomoustak/TicTacToe) | Interactive classic game |
+| [PHP](https://github.com/jojomoustak/PHP) | Server-side development & databases |
 
 ## Areas of Interest
 
-- Web & Mobile Application Development
 - Software Engineering
-- Full-Stack Development
-- UI/UX & Product Design
-- Artificial Intelligence & Automation
+- Application Development
+- Backend Development
+- Database Systems
+- Software Architecture
 
 ## GitHub Statistics
 
@@ -64,11 +53,9 @@ Exercises, implementations and personal projects.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jojomoustak&show_icons=true&theme=github_dark&hide_border=true&hide_rank=true" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jojomoustak&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jojomoustak&layout=compact&theme=github_dark&hide_border=true&langs_count=8" />
 
-<img width="98%" src="https://streak-stats.demolab.com?user=jojomoustak&theme=github-dark-blue&hide_border=true" />
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=jojomoustak&theme=github-compact&hide_border=true" />
+<img width="75%" src="https://streak-stats.demolab.com?user=jojomoustak&theme=github-dark-blue&hide_border=true" />
 
 </div>
 
@@ -77,10 +64,11 @@ Exercises, implementations and personal projects.
 <div align="center">
 
 <a href="https://www.instagram.com/jojomoustak/">
-  <img src="https://img.shields.io/badge/Instagram-181717?style=for-the-badge&logo=instagram&logoColor=white" />
+  <img src="https://img.shields.io/badge/Instagram-181717?style=flat-square&logo=instagram&logoColor=white" />
 </a>
 
 </div>
+
 
 
 
