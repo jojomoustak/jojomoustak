@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**jojomoustak/jojomoustak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">JoJoMoustak</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Software Developer | Application Development
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## About Me
+
+I'm a software developer focused on building practical,
+reliable and user-friendly applications while continuously
+expanding my technical skills.
+
+## Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,ts,react,html,css,git,github,linux,vscode" />
+</p>
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| [Pomodoro](https://github.com/jojomoustak/Pomodoro) | Productivity timer |
+| [eShop](https://github.com/jojomoustak/eShop) | Web development project |
+| [BarberShop](https://github.com/jojomoustak/BarberShop) | Website project |
+| [TicTacToe](https://github.com/jojomoustak/TicTacToe) | Interactive game |
+
+## Current Focus
+
+- Software Engineering
+- Backend Development
+- Databases
+- Application Architecture
+
+---
+
+<p align="center">
+  Learning. Building. Improving.
+</p>
+
