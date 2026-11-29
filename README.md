@@ -35,20 +35,21 @@ SQL · PL/SQL · Oracle Database · JavaFX
   <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,nodejs,npm,linux,windows" />
 </p>
 
+
 ## Programming Repositories
 
-A collection of exercises, examples and personal projects
-documenting my progress in software development.
+Exercises, implementations and personal projects.
 
-| Language | Repository |
+| Repository | Focus |
 | :--- | :--- |
-| <img src="https://skillicons.dev/icons?i=java" width="25" /> Java | [Explore](https://github.com/jojomoustak/Java) |
-| <img src="https://skillicons.dev/icons?i=py" width="25" /> Python | [Explore](https://github.com/jojomoustak/Python) |
-| <img src="https://skillicons.dev/icons?i=cpp" width="25" /> C++ | [Explore](https://github.com/jojomoustak/CPP) |
-| SQL & PL/SQL | [Explore](https://github.com/jojomoustak/SQL) |
-| <img src="https://skillicons.dev/icons?i=js" width="25" /> JavaScript | [Explore](https://github.com/jojomoustak/JavaScript) |
-| <img src="https://skillicons.dev/icons?i=ts" width="25" /> TypeScript | [Explore](https://github.com/jojomoustak/TypeScript) |
-| <img src="https://skillicons.dev/icons?i=html,css" width="55" /> HTML & CSS | [Explore](https://github.com/jojomoustak/HTML-CSS) |
+| [Java](https://github.com/jojomoustak/Java) | OOP, JavaFX & application development |
+| [Python](https://github.com/jojomoustak/Python) | Programming & automation |
+| [C++](https://github.com/jojomoustak/CPP) | Algorithms & programming fundamentals |
+| [SQL & PL/SQL](https://github.com/jojomoustak/SQL) | Databases & queries |
+| [JavaScript](https://github.com/jojomoustak/JavaScript) | Web development & APIs |
+| [TypeScript](https://github.com/jojomoustak/TypeScript) | Type-safe development |
+| [HTML & CSS](https://github.com/jojomoustak/HTML-CSS) | Web design & responsive layouts |
+
 
 ## Selected Projects
 
