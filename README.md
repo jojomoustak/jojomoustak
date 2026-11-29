@@ -11,16 +11,6 @@ Alongside my studies, I work on personal projects,
 explore different programming languages and experiment
 with software development and design.
 
-## Featured Project
-
-### MedTrack
-
-**Medication management, simplified.**
-
-An independent software project focused on medication
-identification, organization and accessibility through
-a modern digital experience.
-
 ## Languages & Technologies
 
 <p>
