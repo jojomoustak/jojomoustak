@@ -14,7 +14,7 @@ exercises, personal projects and practical implementations.
   <img src="https://skillicons.dev/icons?i=java,py,cpp,cs,dotnet,js,ts,php,html,css,react" />
 </p>
 
-SQL · PL/SQL · Oracle Database · JavaFX
+SQL · PL/SQL · Oracle Database · JavaFX · XAML · WPF
 
 ## Development Tools
 
@@ -33,6 +33,7 @@ progress in software development.
 | [Python](https://github.com/jojomoustak/Python) | Programming & automation |
 | [C++](https://github.com/jojomoustak/CPP) | Algorithms & programming fundamentals |
 | [C#](https://github.com/jojomoustak/CSharp) | C# fundamentals, OOP & .NET development |
+| [XAML](https://github.com/jojomoustak/XAML) | Desktop interfaces with WPF & MVVM |
 | [SQL & PL/SQL](https://github.com/jojomoustak/SQL) | Databases & queries |
 | [JavaScript](https://github.com/jojomoustak/JavaScript) | Web development & APIs |
 | [TypeScript](https://github.com/jojomoustak/TypeScript) | Type-safe development |
