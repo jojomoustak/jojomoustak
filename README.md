@@ -39,6 +39,7 @@ progress in software development.
 | [TypeScript](https://github.com/jojomoustak/TypeScript) | Type-safe development |
 | [HTML & CSS](https://github.com/jojomoustak/HTML-CSS) | Web design & responsive layouts |
 | [PHP](https://github.com/jojomoustak/PHP) | Server-side development & databases |
+| [Electronics](https://github.com/jojomoustak/Electronics) | Digital logic, circuits & Arduino |
 
 ## Areas of Interest
 
