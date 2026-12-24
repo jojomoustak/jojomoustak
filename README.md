@@ -19,7 +19,7 @@ SQL · PL/SQL · Oracle Database · JavaFX · XAML · WPF
 ## Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,docker,nodejs,npm,linux,windows" />
+  <img src="https://skillicons.dev/icons?i=idea,vscode,visualstudio,godot,git,github,docker,nodejs,npm,linux,windows" />
 </p>
 
 ## Programming Repositories
